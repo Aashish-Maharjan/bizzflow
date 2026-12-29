@@ -87,7 +87,7 @@ const purchaseOrderSchema = new mongoose.Schema({
   approvalHistory: [{
     status: {
       type: String,
-      enum: ['approved', 'rejected', 'cancelled']
+      enum: ['pending', 'approved', 'rejected', 'cancelled']
     },
     by: {
       type: mongoose.Schema.Types.ObjectId,

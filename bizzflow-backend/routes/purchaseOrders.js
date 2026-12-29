@@ -336,7 +336,7 @@ router.delete('/:id/permanent', auth, async (req, res) => {
 router.put('/:id/status', [
   auth,
   [
-    check('status', 'Status is required').isIn(['approved', 'rejected', 'cancelled']),
+    check('status', 'Status is required').isIn(['pending', 'approved', 'rejected', 'cancelled']),
     check('note', 'Note is required').not().isEmpty()
   ]
 ], async (req, res) => {
