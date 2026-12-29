@@ -135,7 +135,7 @@ const purchaseOrderSchema = new mongoose.Schema({
 });
 
 // Auto-generate order number before saving
-purchaseOrderSchema.pre('save', async function(next) {
+purchaseOrderSchema.pre('validate', async function(next) {
   try {
     if (this.isNew) {
       console.log('Generating order number for new purchase order...');
